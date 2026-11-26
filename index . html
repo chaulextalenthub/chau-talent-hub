@@ -1,1 +1,32 @@
-https://chatgpt.com/share/6b08956c-3c34-83e9-bc68-8173a3ea22ab
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chau Talent Hub</title>
+<style>
+body {
+  background: #101014;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 40px 20px;
+}
+h1 { color: #b78cff; }
+button {
+  background: #7950e8;
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  padding: 14px 24px;
+}
+</style>
+</head>
+<body>
+<h1>Chau Talent Hub</h1>
+<p>Onyesha kipaji chako. Pata fursa.</p>
+<button onclick="alert('Karibu Chau Talent Hub!')">
+Anza Sasa
+</button>
+</body>
+</html>
